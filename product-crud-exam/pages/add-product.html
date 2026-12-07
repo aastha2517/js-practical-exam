@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <title>Add-Products</title>
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="header">
+                        <nav class="navbar bg-body-tertiary">
+                            <div class="container-fluid">
+                                <a class="navbar-brand">Navbar</a>
+                                <form class="d-flex" role="search">
+                                    <input class="form-control me-2" type="search" placeholder="Search"
+                                        aria-label="Search" />
+                                    <button class="btn btn-outline-success" type="submit">Search</button>
+                                </form>
+                            </div>
+                        </nav>
+                    </div>
+
+                    <form class="row g-3 pt-5" id="form">
+
+                        <div class="row">
+                            <div class="col">
+                                <input type="text" class="form-control" placeholder="Product Title"
+                                    aria-label="Product Title" id="pro-title">
+                                <p id="title-err-msg"></p>
+                            </div>
+                            <div class="col">
+                                <input type="text" class="form-control" placeholder="Product category" aria-label="Product category" id="pro-category">
+                                <p id="category-err-msg"></p>
+                            </div>
+                        </div>
+                        <div class="row mt-3">
+                            <div class="col">
+                                <input type="text" class="form-control" placeholder="Product Price"
+                                aria-label="Product Price" id="pro-price">
+                                <p id="price-err-msg"></p>
+                            </div>
+                            <div class="col">
+                                <input type="text" class="form-control" placeholder="Product discount" aria-label="Product discount" id="pro-discount">
+                                <p id="discount-err-msg"></p>
+                            </div>
+                        </div>
+                        <div class="col-12">    
+                            <label for="pro-description" class="form-label">Product Details</label>
+                            <input type="text" class="form-control" id="pro-description" placeholder="Product description">
+                            <p id="description-err-msg"></p>
+                        </div>
+                        <div class="col-12">
+                            <button type="submit" class="btn btn-primary">Add Product</button>
+                            
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </header>
+    <script src="../js/add-products.js"></script>
+</body>
+
+</html>
